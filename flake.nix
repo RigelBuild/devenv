@@ -250,6 +250,8 @@
           devenv-static-unwrapped = workspaceStatic.rawCrates.devenv.build;
           default = self.packages.${system}.devenv;
           crate2nix = pkgs.crate2nix;
+          # Dated nightly Cargo toolchain for the Rust D15 adapter (RIG-7967).
+          cargo = pkgs.rust-bin.fromRustupToolchainFile ./rust-toolchain.toml;
           # Tools and shell helpers that `devenv-run-tests` runs `.test.sh` in.
           devenv-test-env = pkgs.callPackage ./devenv-run-tests/test-env.nix { };
         }

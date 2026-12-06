@@ -1,0 +1,4 @@
+# Dated nightly pin for the Rust D15 Cargo adapter (RIG-7967, rust.md § 1).
+[toolchain]
+channel = "nightly-2026-11-26"
+components = ["rustfmt", "clippy"]
