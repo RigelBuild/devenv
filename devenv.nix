@@ -155,6 +155,11 @@ in
     ];
   };
 
+  tasks."devenv:cargo:version" = {
+    description = "Print the version of Cargo pinned by the root flake";
+    exec = "nix shell .#cargo -c cargo --version";
+  };
+
   git-hooks =
     let
       modulePath = "^src/modules/";
